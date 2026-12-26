@@ -1,0 +1,7 @@
+return {
+	MainWorld = 89269487392656,
+	Ranked = 117776825536622,
+	TradeHub = 114952803826164,
+	AFKWorld = 108635921172839,
+	StaffServer = 71143773118770,
+}
